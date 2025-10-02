@@ -1,0 +1,28 @@
+<svg width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+  <!-- Simple Nigerian Weather Bot Favicon -->
+  <circle cx="16" cy="16" r="15" fill="#10B981"/>
+  <circle cx="16" cy="16" r="15" fill="none" stroke="white" stroke-width="1"/>
+  
+  <!-- Simple Bot Face -->
+  <rect x="10" y="18" width="12" height="8" rx="4" fill="#047857"/>
+  
+  <!-- Bot Eyes -->
+  <circle cx="13" cy="21" r="1.5" fill="white"/>
+  <circle cx="19" cy="21" r="1.5" fill="white"/>
+  <circle cx="13" cy="21" r="0.8" fill="#059669"/>
+  <circle cx="19" cy="21" r="0.8" fill="#059669"/>
+  
+  <!-- Bot Smile -->
+  <path d="M 12 24 Q 16 26 20 24" stroke="white" stroke-width="1" fill="none" stroke-linecap="round"/>
+  
+  <!-- Weather Sun -->
+  <circle cx="24" cy="8" r="2" fill="#FCD34D"/>
+  
+  <!-- Weather Cloud -->
+  <ellipse cx="8" cy="12" rx="4" ry="2.5" fill="white" opacity="0.9"/>
+  
+  <!-- Nigerian Flag Accent -->
+  <rect x="6" y="4" width="20" height="2" fill="#059669" opacity="0.4"/>
+  <rect x="6" y="6" width="20" height="2" fill="white" opacity="0.6"/>
+  <rect x="6" y="8" width="20" height="2" fill="#059669" opacity="0.4"/>
+</svg>
